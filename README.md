@@ -17,7 +17,7 @@ Where is the business exposed to risk?
 
 The final output is an interactive Excel dashboard that highlights KPIs, customer segments, seasonal trends, and revenue drivers.
 
-! [Dashboard](https://github.com/sshankt/Customer-Shopping-Trends-Analysis-Dashboard-with-Excel)
+![Customer Sales Trend Dashboard](https://github.com/sshankt/Customer-Shopping-Trends-Analysis-Dashboard-with-Excel/blob/main/image%20(2).png)
 
 ## 📊 Dataset Columns
 
